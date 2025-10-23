@@ -1,0 +1,21 @@
+{
+  "name": "funding-rate-monitor-docs",
+  "version": "1.0.0",
+  "description": "多交易所资金费率监控与套利机会分析平台文档",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "docs:serve": "vitepress serve docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.0.0-rc.31",
+    "vue": "^3.4.0",
+    "markdown-it-mathjax3": "^4.3.2",
+    "mermaid": "^10.6.1"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
